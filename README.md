@@ -3,7 +3,7 @@
 What's up! Glad you made it here ⚡  
 If you dropped in from my Instagram ([@hadi.f.hrp](https://instagram.com/hadi.f.hrp)) or found this through my portfolio, welcome aboard.
 
-**The Crimson Eye** is a procedural, real-time ASCII art animation built from scratch in Python. Zero external video files or image assets—just pure math, custom noise shaders, and thousands of characters rendering live on your screen. Zero coding background—or just curious and want to learn how it works? No problem at all—you can dive into the code to learn and experiment, or get it running on your own laptop in about 2 minutes.
+**The Crimson Eye** is a procedural, real-time ASCII art animation built from scratch in Python. Zero external video files or image assets just pure math, custom noise shaders, and thousands of characters rendering live on your screen. Zero coding background—or just curious and want to learn how it works? No problem at all you can dive into the code to learn and experiment, or get it running on your own laptop in about 2 minutes.
 
 ---
 
@@ -26,7 +26,7 @@ If you dropped in from my Instagram ([@hadi.f.hrp](https://instagram.com/hadi.f.
 1. Create a new folder on your Desktop named `the-crimson-eye`.
 2. In VS Code, go to **File → Open Folder** and select that folder.
 3. Click the **New File** icon on the left sidebar and name it `eye_2.py`.
-4. Open `eye_2.py` right here in this GitHub repository, click the **Copy raw file** button (overlapping squares icon at the top-right of the code viewer), and paste everything into your empty `eye_2.py`.
+4. Open `eye_2.py` right here in this GitHub repository, click the **Copy raw file** button (overlapping squares icon at the top right of the code viewer), and paste everything into your empty `eye_2.py`.
 5. Hit <kbd>Ctrl + S</kbd> (Windows) or <kbd>Cmd + S</kbd> (Mac) to save.
 
 ### Step 3: Fire It Up
