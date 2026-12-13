@@ -3,7 +3,7 @@
 What's up! Glad you made it here ⚡  
 If you dropped in from my Instagram ([@hadi.f.hrp](https://instagram.com/hadi.f.hrp)) or found this through my portfolio, welcome aboard.
 
-**The Crimson Eye** is a procedural, real-time ASCII art animation built from scratch in Python. Zero external video files or image assets just pure math, custom noise shaders, and thousands of characters rendering live on your screen. Zero coding background—or just curious and want to learn how it works? No problem at all you can dive into the code to learn and experiment, or get it running on your own laptop in about 2 minutes.
+**The Crimson Eye** is a procedural, real time ASCII art animation built from scratch in Python. Zero external video files or image assets just pure math, custom noise shaders, and thousands of characters rendering live on your screen. Zero coding background or just curious and want to learn how it works? No problem at all you can dive into the code to learn and experiment, or get it running on your own laptop in about 2 minutes.
 
 ---
 
